@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitVerse - AR/VR Fitness Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div class="hero">
+        <div class="hero-content">
+            <h1 class="project-title">FitVerse</h1>
+            <p class="tagline">Immersive Fitness Reimagined</p>
+            
+            
+            <div class="value-proposition">
+                <p>FitVerse transforms your fitness routine by combining AR/VR technology with real-time emotion recognition. Experience personalized workouts that adapt to your emotional state, creating an engaging and motivating fitness journey in an immersive virtual environment.</p>
+            </div>
+            
+            
+            <button class="cta-button" onclick="openRegistrationForm()">Start Your Immersive Fitness Journey</button>
+        </div>
+    </div>
+
+   
+    <div id="registrationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegistrationForm()">&times;</span>
+            <h2>Join FitVerse</h2>
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="fitness-level">Fitness Level</label>
+                    <select id="fitness-level" name="fitness-level" required>
+                        <option value="">Select your level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="interests">Fitness Interests</label>
+                    <textarea id="interests" name="interests" placeholder="What fitness activities interest you?" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Register Now</button>
+            </form>
+            <p class="form-note">✓ We'll notify you when early access becomes available.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
